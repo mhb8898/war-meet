@@ -1,0 +1,10 @@
+linters:
+  enable:
+    - gofmt
+    - govet
+    - errcheck
+    - staticcheck
+linters-settings:
+  errcheck:
+    check-type-assertions: true
+    check-blank: true
